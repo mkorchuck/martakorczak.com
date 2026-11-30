@@ -47,7 +47,7 @@ math: false
   <p class="paper-title">Publish or Perish? Tenure Requirements, Gender, and Academic Career Preferences among Young Economists<br><span class="paper-subtitle">Experimental Evidence From Economics Job Market Candidates</span></p>
   <p class="paper-authors">with <a href="https://sites.google.com/site/mariacubel/home">Maria Cubel</a> and <a href="https://sites.google.com/view/christinasarahhauser">Christina Sarah Hauser</a></p>
   <div class="paper-links">
-    <details><summary>Abstract</summary><p>We investigate the effect of tenure requirements on the supply of female candidates for academic positions in Economics. Economic research is known for having a “leaky pipeline”: Despite high early-stage academic achievements, only few women reach tenured positions. Within a hypothetical choice experiment, we aim to quantify the willingness of PhD candidates in economics to give up salary, low teaching loads, or prestigious positions for jobs with less stringent tenure requirements. We hypothesize that high publication requirements for tenure deter female economists from pursuing a career in academia. Our findings aim to inform policies to retain female talent in academia.</p></details>
+    <details><summary>Abstract</summary><p></p></details>
   </div>
 </div>
 
